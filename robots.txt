@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yabferrari180388.github.io/sitemap.xml
